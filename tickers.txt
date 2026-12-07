@@ -40,3 +40,4 @@ SPY
 QQQ
 NBIS
 BE
+TXN
